@@ -1,0 +1,3 @@
+Silnik składa się z kilku modułów: szachownicy (`mchess:board`), moduły generowania ruchów (`mchess::pieces`), silnika ewaluacyjnego (`mchess:evaluation`), algorytmu Minimax (`mchess:search`), algorytmu MCTS (`mchess:mcts`), faktycznego silnika (moduł łączący Minimax i MCTS, `mchess:engine`), protokołu UCI (`mchess:protocol`), książki otwarć (`mchess:book`) i serwera WebSocket (`mchess:server`). 
+
+Do większości modułów zostały napisane adekwatne testy, które powinny weryfikować prawidłowe działanie każdego z komponentów. Prowadzenie aktualnych testów pomogło również podczas znajdowania błędów, głównie związanych z generowaniem ruchów (głównie pomógł test `test_perft`, który jest implementacją popularnego testu wydajności).
