@@ -1,0 +1,5 @@
+To repozytorium zawiera kod silnika szachowego używanego w projekcie [GambitPlus](https://github.com/oskaars/Motorola123/) - aplikacji webowej do grania w szachy, stworzonej na potrzeby konkursu [Motorola Science Cup](https://science-cup.pl/). Sam silnik nie jest zbyt mocny, ponieważ sprawnie potrafi osiągnąć głębię 7 (czasami idzie mu lepiej, czasami nawet głębia 7 jest problematyczna) oraz domyślnie nie używa książek otwarć (o czym więcej będzie w następnych częściach dokumentacji).
+
+Oryginalnie silnik napisany był w TypeScript, lecz ze względów na problemy z optymalizacją postanowiłem przepisać go na Rust.
+
+Nazwa mchess-rust jest robocza (`m` pochodzi od Motorola, reszta jest oczywista), lecz ponieważ sama nazwa projektu została wybrana na dzień przed zakończeniem konkursu nie zmieniałem już nazwy repozytorium.
