@@ -16,6 +16,7 @@ Podczas sprawdzania dostępnych ruchów, sprawdzana jest równoległość wektor
 Zwiazania fantomowe to związania, które nie są w istocie związaniem bezwarunkowym, ale przechodzą przez figurę, która może zostać zbita w przelocie. Pozwala to na sprawdzanie czy bicie w przelocie jest możliwe bez potrzeby sprawdzania tego ruchu.
 
 Na poniższym zdjęciu strzałka symbolizuje związanie fantomowe, pozycja podobna do pozycji znalezionej podczas testowania `perft`
+
 ![image](https://github.com/user-attachments/assets/c9abb11e-3941-47af-9705-72906dac19c1)
 
 ### Ruchy blokujące
@@ -23,4 +24,5 @@ Ruchy blokujące to kolejny sposób na ominięcie wykonywania ruchu podczas spra
 Do tego jest wykorzystywany poziom zagrożenia. W celu uniknięcia generacji dostępnych ruchów dla figury, użyłem kontrolowanych pól. Dla wszystkich figur, poza pionem, wszystkie kontrolowane pola są przy okazji prawidłowym ruchem. Ponieważ nie jest tak w przypadku pionów, należy rozwiązać ten problem poprzez rozdzielanie na podstawie rodzaju ruchu: `ControlThreat::Threatning` w przypadku bicia lub en passant, w każdym innym przypadku `ControlThreat::PotentialMove`.
 
 Na zielono: `ControlThreat::PotentialMove`, na czerwono `ControlThreat::Threatning`
+
 ![image](https://github.com/user-attachments/assets/5cd33ac7-ff44-42df-9c45-2d29843b953b)
